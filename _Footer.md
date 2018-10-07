@@ -1,1 +1,1 @@
-.
+![](http://www.speccorp.com/sites/all/themes/speclagoon/images/footer-background.svg).
